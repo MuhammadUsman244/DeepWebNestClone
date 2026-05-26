@@ -1,0 +1,76 @@
+*{
+    background-color:rgb(34, 38, 52);
+    font-family:Arial, Helvetica, sans-serif;
+    color:white;
+}
+img{
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+    height:180px;
+    width:180px;
+}
+.menu{
+    display:flex;
+    align-items: center;
+    justify-content:center;
+    gap:10px;
+    font-size:20px;
+}
+.menu .icon{
+    font-size:40px;
+}
+.menu button{
+    height:40px;
+    width:40px;
+    border-radius:50%;
+    text-align:center;
+    font-size:22px;
+    cursor:pointer;
+}
+.list{
+    border:1px rgb(85, 83, 83) solid;
+    width:400px;
+    margin: auto;
+    border-radius:14px;
+    background-color:rgb(56, 58, 69);
+    
+}
+.list ol li{
+    border:1px rgb(113, 99, 99) solid;
+    padding:16px;
+    border-radius:10px;
+    margin:16px 10px 10px 0px;
+    background-color:rgb(56, 58, 69);
+    position:relative;
+    list-style:none;
+    counter-increment:item;
+    
+}
+.list ol{
+    background-color:rgb(56, 58, 69);
+    counter-reset:item;
+}
+.list ol li a{
+    background-color:rgb(56, 58, 69);
+}
+.list ol li::before{
+    content:counter(item);
+    position:absolute;
+
+    width:25px;
+    height:25px;
+    border-radius:50%;
+    
+    border:1px white solid;
+    
+    top:50%;
+    left:-15px;
+
+    transform: translateY(-50%);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    
+    background-color:rgb(158, 2, 2);
+}
